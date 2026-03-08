@@ -1,5 +1,5 @@
 language = "c"
-run = "gcc -o labrabota2-1 /home/runner/workspace/src/main.c"
+run = "gcc -o labrabota2-1 /home/runner/workspace/src/main.c && ls -la && ./labrabota2-1"
 
 [agent]
 expertMode = true
